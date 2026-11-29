@@ -1,4 +1,4 @@
-# Best Claude Skills
+# Dexter Claude Skills
 
 ![Licence: MIT](https://img.shields.io/badge/licence-MIT-green) ![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-D97757) ![Skills: 1](https://img.shields.io/badge/skills-4-blue)
 
@@ -41,13 +41,13 @@ Worked before-and-after examples for each principle are in [EXAMPLES.md](skills/
 Inside Claude Code, add this repository as a marketplace:
 
 ```
-/plugin marketplace add DexterslabAi/best_claude_skills
+/plugin marketplace add DexterslabAi/dexter-claude-skills
 ```
 
 Then install the plugin:
 
 ```
-/plugin install best-claude-skills@dexterslab-skills
+/plugin install dexter-claude-skills@dexterslab-skills
 ```
 
 The skills become available in every project.
@@ -57,20 +57,20 @@ The skills become available in every project.
 New project:
 
 ```bash
-curl -o CLAUDE.md https://raw.githubusercontent.com/DexterslabAi/best_claude_skills/main/CLAUDE.md
+curl -o CLAUDE.md https://raw.githubusercontent.com/DexterslabAi/dexter-claude-skills/main/CLAUDE.md
 ```
 
 Existing project (append to your current file):
 
 ```bash
 echo "" >> CLAUDE.md
-curl https://raw.githubusercontent.com/DexterslabAi/best_claude_skills/main/CLAUDE.md >> CLAUDE.md
+curl https://raw.githubusercontent.com/DexterslabAi/dexter-claude-skills/main/CLAUDE.md >> CLAUDE.md
 ```
 
 ## Repository structure
 
 ```
-best_claude_skills/
+dexter-claude-skills/
 ├── .claude-plugin/
 │   ├── marketplace.json      # Marketplace definition for /plugin marketplace add
 │   └── plugin.json           # Plugin manifest listing the skills

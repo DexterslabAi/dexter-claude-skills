@@ -9,7 +9,7 @@
   },
   "plugins": [
     {
-      "name": "best-claude-skills",
+      "name": "dexter-claude-skills",
       "source": "./",
       "description": "Curated Claude skills: Dexter Coding Principles, Answer-First Writing, 3D Cartoon SVG and AI Build Checklist",
       "version": "1.1.0",
