@@ -1,0 +1,23 @@
+{
+  "name": "dexterslab-skills",
+  "owner": {
+    "name": "DexterslabAi"
+  },
+  "metadata": {
+    "description": "Curated Claude skills and guidelines by DexterslabAi",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "claude-skills",
+      "source": "./",
+      "description": "Curated Claude skills, starting with the Karpathy-inspired coding guidelines: Think Before Coding, Simplicity First, Surgical Changes, Goal-Driven Execution",
+      "version": "1.0.0",
+      "author": {
+        "name": "DexterslabAi"
+      },
+      "keywords": ["claude", "skills", "guidelines", "coding", "karpathy"],
+      "category": "workflow"
+    }
+  ]
+}
