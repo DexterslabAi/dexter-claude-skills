@@ -1,6 +1,6 @@
 # Dexter Claude Skills
 
-![Licence: MIT](https://img.shields.io/badge/licence-MIT-green) ![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-D97757) ![Skills: 1](https://img.shields.io/badge/skills-4-blue)
+![Licence: MIT](https://img.shields.io/badge/licence-MIT-green) ![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-D97757) ![Skills: 4](https://img.shields.io/badge/skills-4-blue)
 
 A curated, growing collection of **Claude skills and guidelines** that I use across my AI builds: agents, dashboards, websites and automation tools. Each skill is packaged so it can be installed straight into Claude Code as a plugin, or dropped into any project as a `CLAUDE.md`.
 
