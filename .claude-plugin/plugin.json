@@ -1,11 +1,25 @@
 {
   "name": "best-claude-skills",
-  "description": "A curated collection of Claude skills and guidelines used across AI builds, starting with the Karpathy-inspired coding guidelines",
-  "version": "1.0.0",
+  "description": "Curated Claude skills for AI builds: coding principles, answer-first writing, 3D cartoon SVG design and an AI build checklist",
+  "version": "1.1.0",
   "author": {
     "name": "DexterslabAi"
   },
   "license": "MIT",
-  "keywords": ["claude", "skills", "guidelines", "best-practices", "coding", "karpathy"],
-  "skills": ["./skills/karpathy-guidelines"]
+  "keywords": [
+    "claude",
+    "skills",
+    "guidelines",
+    "coding",
+    "writing",
+    "svg",
+    "ai-agents",
+    "dashboards"
+  ],
+  "skills": [
+    "./skills/dexter-coding-principles",
+    "./skills/answer-first-writing",
+    "./skills/cartoon-3d-svg",
+    "./skills/ai-build-checklist"
+  ]
 }

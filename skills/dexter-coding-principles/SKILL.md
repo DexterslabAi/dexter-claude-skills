@@ -1,12 +1,14 @@
 ---
-name: karpathy-guidelines
+name: dexter-coding-principles
 description: Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code to avoid overcomplication, make surgical changes, surface assumptions, and define verifiable success criteria.
 license: MIT
 ---
 
-# Karpathy Guidelines
+# Dexter Coding Principles
 
 Behavioral guidelines to reduce common LLM coding mistakes, derived from [Andrej Karpathy's observations](https://x.com/karpathy/status/2015883857489522876) on LLM coding pitfalls.
+
+> Based on [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) by Jiayuan Zhang (forrestchang) and contributors, MIT licence.
 
 **Tradeoff:** These guidelines bias toward caution over speed. For trivial tasks, use judgment.
 

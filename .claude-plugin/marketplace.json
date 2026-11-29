@@ -5,18 +5,25 @@
   },
   "metadata": {
     "description": "Curated Claude skills and guidelines by DexterslabAi",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "best-claude-skills",
       "source": "./",
-      "description": "Curated Claude skills, starting with the Karpathy-inspired coding guidelines: Think Before Coding, Simplicity First, Surgical Changes, Goal-Driven Execution",
-      "version": "1.0.0",
+      "description": "Curated Claude skills: Dexter Coding Principles, Answer-First Writing, 3D Cartoon SVG and AI Build Checklist",
+      "version": "1.1.0",
       "author": {
         "name": "DexterslabAi"
       },
-      "keywords": ["claude", "skills", "guidelines", "coding", "karpathy"],
+      "keywords": [
+        "claude",
+        "skills",
+        "coding",
+        "writing",
+        "svg",
+        "ai-agents"
+      ],
       "category": "workflow"
     }
   ]
