@@ -9,7 +9,7 @@
   },
   "plugins": [
     {
-      "name": "claude-skills",
+      "name": "best-claude-skills",
       "source": "./",
       "description": "Curated Claude skills, starting with the Karpathy-inspired coding guidelines: Think Before Coding, Simplicity First, Surgical Changes, Goal-Driven Execution",
       "version": "1.0.0",
